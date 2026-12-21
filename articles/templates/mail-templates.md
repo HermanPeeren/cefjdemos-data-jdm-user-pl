@@ -51,7 +51,7 @@ Dostępne znaczniki zastępcze różnią się w zależności od wiadomości e-ma
 
 Ta karta jest dostępna tylko wtedy, gdy w *Szablony wiadomości e-mail: Opcje* ustawiono *Ustawienia wiadomości e-mail dla poszczególnych szablonów* na *Tak*. Poniższa ilustracja przedstawia zrzut ekranu z ustawieniem *Ustawienia wiadomości e-mail* na *Nie*. Po ustawieniu na *Tak* pojawi się więcej pól formularza, które zastąpią opcje wiadomości e-mail ustawione w konfiguracji globalnej, na karcie Serwer.
 
-![formularz edycji szablonu wiadomości e-mail](../../../en/images/templates/mail-templates/04-mail-template-edit-options.png)
+![formularz edycji szablonu wiadomości e-mail](../../../pl/images/templates/mail-templates/04-mail-template-edit-options.png)
 
 Jeśli chcesz wysłać ukrytą kopię wychodzącej wiadomości e-mail na określony adres e-mail, możesz wprowadzić go w polu *Wyślij kopię na adres e-mail*.
 
@@ -97,3 +97,5 @@ Po utworzeniu nadpisania możesz dostosować układ i style wiadomości e-mail b
 | Użytkownicy: nowy użytkownik | Użytkownik — Joomla! | Wysyłana nowemu użytkownikowi po utworzeniu konta na zapleczu. |
 
 *Przetłumaczone przez openai.com*
+
+
